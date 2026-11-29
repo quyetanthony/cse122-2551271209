@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-style: italic;
+}
+.khung-tho {
+    width: 640px;
+    background-color: #FFFDE7;
+    padding: 24px;
+    text-align: center;
+    border: 1px solid #9E9E9E;
+}
+h1 {
+    color:#D40000;
+    background-color:#FFD9E6;
+    font-size: 26px;
+    padding: 6px;
+    margin: 0 0 20px;
+    font-style: normal;
+}
+.xanh {
+    color:#0033CC;
+}
+.do {
+    color:#D40000;
+}
+hr {
+    width: 55%;
+    background-color:rgba(10, 106, 217, 0.764);
+}
