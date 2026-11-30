@@ -1,0 +1,43 @@
+body{
+    background-color: #FAF3E0;
+}
+h1{
+    color: #E65100;
+    font-size: 26px;
+    text-align: center;
+}
+.bo-cuc{
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    max-width: 750px; 
+    margin: 0 auto;
+}
+table{
+    width: 100%;
+    background-color: #FFFFFF;
+    border-collapse: collapse; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+th, td{
+    border-bottom:1px solid #E0D6C2;
+}
+thead{
+    background-color: #E65100;
+    color: #FFFFFF;
+    padding: 9px 12px;
+    font-weight: bold;
+}
+.stt{
+    width: 60px;
+    text-align: center;
+}
+.tenmon{
+    text-align: left;
+}
+tbody tr:nth-child(odd){
+    background-color: #FFFFFF;
+}
+tbody tr:nth-child(even){
+    background-color: #FDF8EF;
+}
