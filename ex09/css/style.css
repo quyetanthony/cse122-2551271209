@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 36px 16px;
+  background-color: #f1f5f9;
+  color: #334155;
+  line-height: 1.5;
+}
+
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  padding: 36px 24px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 18px auto;
+  background-color: #FFFFFF;
+  color: #1565C0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.ho-ten {
+  margin: 0 0 6px 0;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.chuc-danh {
+  margin: 0 0 28px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #dbeafe;
+}
+
+.lien-he {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+}
+
+.lien-he li {
+  margin-bottom: 12px;
+}
+
+.lien-he li:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai {
+  padding: 30px 34px;
+}
+
+.muc-cv {
+  margin-bottom: 22px;
+}
+
+.muc-cv:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai h3 {
+  margin: 0 0 10px 0;
+  color: #1565C0;
+  font-size: 16px;
+  font-weight: 700;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e3ebf5;
+}
+
+.muc-cv p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.danh-sach-ky-nang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.the-ky-nang {
+  background-color: #e8f0fe;
+  color: #1565C0;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.lien-ket a {
+  color: #1565C0;
+  text-decoration: underline;
+}
