@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 12 — In lịch</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-chinh">
+    <section class="o-lich" aria-live="polite">
+      <div class="lich-nam" id="hien-nam">2026</div>
+      <div class="lich-thang" id="hien-thang">Tháng 12</div>
+      <div class="lich-ngay" id="hien-ngay">24</div>
+      <div class="lich-thu" id="hien-thu">Thứ năm</div>
+    </section>
+
+    <p class="loi-chao" id="loi-chao">Chào buổi sáng!</p>
+
+    <form class="form-nhap" id="form-lich">
+      <div class="nhom-nhap">
+        <label for="nhap-ngay">Ngày</label>
+        <input type="number" id="nhap-ngay" name="ngay" min="1" max="31" required>
+      </div>
+      <div class="nhom-nhap">
+        <label for="nhap-thang">Tháng</label>
+        <input type="number" id="nhap-thang" name="thang" min="1" max="12" required>
+      </div>
+      <div class="nhom-nhap">
+        <label for="nhap-nam">Năm</label>
+        <input type="number" id="nhap-nam" name="nam" min="1" max="9999" required>
+      </div>
+      <button type="submit" class="nut-in-lich" id="nut-in-lich">In<br>lịch</button>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
