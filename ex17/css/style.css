@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  background-color: #fff7ed;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.the-form {
+  width: 560px;
+  max-width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 28px 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.tieu-de h1 {
+  margin: 0 0 6px;
+  color: #c2410c;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.tieu-de p {
+  margin: 0 0 22px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.nhom-nhap {
+  margin-bottom: 18px;
+}
+
+.nhom-nhap label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.nhom-nhap input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #111827;
+  background-color: #FFFFFF;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nhom-nhap input:focus {
+  outline: none;
+  border-color: #c2410c;
+}
+
+.nhom-nhap input.hop-le {
+  border-color: #16a34a;
+  background-color: #f0fdf4;
+}
+
+.nhom-nhap input.loi {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.thong-bao {
+  margin: 6px 0 0;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.thong-bao.hop-le {
+  color: #16a34a;
+}
+
+.thong-bao.loi {
+  color: #dc2626;
+}
+
+.nut-dang-ky {
+  width: 100%;
+  padding: 13px;
+  margin-top: 6px;
+  background-color: #c2410c;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nut-dang-ky:hover {
+  background-color: #9a3412;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  .the-form {
+    padding: 20px 18px;
+  }
+
+  .tieu-de h1 {
+    font-size: 21px;
+  }
+
+  .nhom-nhap input {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .nut-dang-ky {
+    padding: 12px;
+    font-size: 15px;
+  }
+}
