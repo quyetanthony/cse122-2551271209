@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="the-form">
+    <header class="tieu-de">
+      <h1>Đăng ký tài khoản</h1>
+      <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+    </header>
+
+    <form id="form-dang-ky" novalidate>
+      <div class="nhom-nhap">
+        <label for="ho-ten">Họ và tên</label>
+        <input type="text" id="ho-ten" name="ho-ten" placeholder="Nhập họ và tên">
+        <p class="thong-bao" id="tb-ho-ten"></p>
+      </div>
+
+      <div class="nhom-nhap">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Nhập email">
+        <p class="thong-bao" id="tb-email"></p>
+      </div>
+
+      <div class="nhom-nhap">
+        <label for="mat-khau">Mật khẩu</label>
+        <input type="password" id="mat-khau" name="mat-khau" placeholder="Ít nhất 6 ký tự">
+        <p class="thong-bao" id="tb-mat-khau"></p>
+      </div>
+
+      <div class="nhom-nhap">
+        <label for="xac-nhan">Xác nhận mật khẩu</label>
+        <input type="password" id="xac-nhan" name="xac-nhan" placeholder="Nhập lại mật khẩu">
+        <p class="thong-bao" id="tb-xac-nhan"></p>
+      </div>
+
+      <button type="submit" class="nut-dang-ky">Đăng ký</button>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
