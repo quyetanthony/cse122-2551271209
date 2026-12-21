@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  background-color: #11161a;
+  color: #e5e7eb;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg-loc {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.trang-hieu-ung {
+  width: 780px;
+  max-width: 100%;
+  text-align: center;
+}
+
+.khung-anh {
+  width: 440px;
+  max-width: 100%;
+  margin: 0 auto 24px;
+  padding: 28px 32px;
+  background-color: #1c2226;
+  border-radius: 12px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+}
+
+.anh-hoa {
+  max-width: 100%;
+  max-height: 220px;
+  display: block;
+  margin: 0 auto 14px;
+  transition: filter 0.25s ease, transform 0.25s ease, opacity 0.25s ease;
+}
+
+.dong-chu {
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(90deg, #d97706, #facc15, #fef08a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nut {
+  background-color: #232b30;
+  color: #e5e7eb;
+  border: 1px solid #374151;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.nut:hover {
+  background-color: #2f3a41;
+}
+
+.nut.dang-chon {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: #FFFFFF;
+}
+
+/* 13 hieu ung CSS Filter & Transform */
+.loc-gray {
+  filter: grayscale(1);
+}
+
+.loc-xray {
+  filter: grayscale(1) invert(1);
+}
+
+.loc-invert {
+  filter: invert(1);
+}
+
+.loc-fliph {
+  transform: scaleX(-1);
+}
+
+.loc-flipv {
+  transform: scaleY(-1);
+}
+
+.loc-glow {
+  filter: drop-shadow(0 0 10px #facc15) drop-shadow(0 0 20px #f59e0b);
+}
+
+.loc-shadow {
+  filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.85));
+}
+
+.loc-bold-shadow {
+  filter: drop-shadow(10px 10px 1px rgba(0, 0, 0, 0.95));
+}
+
+.loc-dropshadow {
+  filter: drop-shadow(8px 8px 10px rgba(250, 204, 21, 0.6));
+}
+
+.loc-blur {
+  filter: blur(3px);
+}
+
+.loc-wave {
+  filter: url(#hieu-ung-wave);
+}
+
+.loc-mask {
+  filter: brightness(0) saturate(100%) invert(78%) sepia(55%) saturate(550%) hue-rotate(8deg);
+  opacity: 0.85;
+}
+
+.loc-alpha {
+  filter: opacity(0.4);
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .khung-anh {
+    padding: 20px 18px;
+  }
+
+  .anh-hoa {
+    max-height: 170px;
+  }
+
+  .dong-chu {
+    font-size: 23px;
+  }
+
+  .thanh-nut {
+    gap: 8px;
+  }
+
+  .nut {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+}
