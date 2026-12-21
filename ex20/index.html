@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hiệu ứng ảnh với CSS Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="svg-loc" aria-hidden="true">
+    <defs>
+      <filter id="hieu-ung-wave">
+        <feTurbulence type="turbulence" baseFrequency="0.03 0.06" numOctaves="2" result="nhieu" />
+        <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="14" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="trang-hieu-ung">
+    <div class="khung-anh">
+      <img id="anh-hoa" class="anh-hoa loc-gray" src="images/hoahong.gif" alt="Hoa hồng">
+      <div class="dong-chu">Special For You</div>
+    </div>
+
+    <div class="thanh-nut" id="thanh-nut" role="group" aria-label="Các hiệu ứng ảnh">
+      <button type="button" class="nut dang-chon" data-filter="loc-gray">Gray</button>
+      <button type="button" class="nut" data-filter="loc-xray">Xray</button>
+      <button type="button" class="nut" data-filter="loc-invert">Invert</button>
+      <button type="button" class="nut" data-filter="loc-fliph">FlipH</button>
+      <button type="button" class="nut" data-filter="loc-flipv">FlipV</button>
+      <button type="button" class="nut" data-filter="loc-glow">Glow</button>
+      <button type="button" class="nut" data-filter="loc-shadow">Shadow</button>
+      <button type="button" class="nut" data-filter="loc-bold-shadow">Bold Shadow</button>
+      <button type="button" class="nut" data-filter="loc-dropshadow">DropShadow</button>
+      <button type="button" class="nut" data-filter="loc-blur">Blur</button>
+      <button type="button" class="nut" data-filter="loc-wave">Wave</button>
+      <button type="button" class="nut" data-filter="loc-mask">Mask</button>
+      <button type="button" class="nut" data-filter="loc-alpha">Alpha</button>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
