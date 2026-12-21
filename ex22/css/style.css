@@ -1,0 +1,150 @@
+:root {
+  --nen: #f8fafc;
+  --the: #ffffff;
+  --vien: #cbd5e1;
+  --chu: #0f172a;
+  --chu-phu: #475569;
+  --nhan: #2563eb;
+  --nut-nen: #2563eb;
+  --nut-tron: #ffffff;
+}
+
+body.toi {
+  --nen: #0f172a;
+  --the: #1e293b;
+  --vien: #334155;
+  --chu: #e2e8f0;
+  --chu-phu: #cbd5e1;
+  --nhan: #60a5fa;
+  --nut-nen: #60a5fa;
+  --nut-tron: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 36px 20px;
+  background-color: var(--nen);
+  color: var(--chu);
+  font-family: Arial, sans-serif;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.khung-trang {
+  width: 820px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.dau-trang {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.dau-trang h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--chu);
+  transition: color 0.35s ease;
+}
+
+.nut-gat {
+  position: relative;
+  width: 56px;
+  height: 30px;
+  padding: 3px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--nut-nen);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.vien-tron {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--nut-tron);
+  transform: translateX(0);
+  transition: transform 0.3s ease;
+}
+
+body.toi .vien-tron {
+  transform: translateX(26px);
+}
+
+.danh-sach-the {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.the-thong-tin {
+  background-color: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  padding: 18px 22px;
+  transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+}
+
+.the-thong-tin h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: var(--nhan);
+  transition: color 0.35s ease;
+}
+
+.the-thong-tin p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--chu-phu);
+  transition: color 0.35s ease;
+}
+
+.the-thong-tin code {
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+.chan-trang {
+  margin-top: 18px;
+}
+
+.chan-trang p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--chu-phu);
+  transition: color 0.35s ease;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 20px 14px;
+  }
+
+  .dau-trang h1 {
+    font-size: 20px;
+  }
+
+  .the-thong-tin {
+    padding: 14px 16px;
+  }
+
+  .the-thong-tin h2 {
+    font-size: 15px;
+  }
+
+  .the-thong-tin p {
+    font-size: 13.5px;
+  }
+}
